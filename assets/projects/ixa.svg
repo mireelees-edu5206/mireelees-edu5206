@@ -1,76 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300">
+<svg xmlns="http://www.w3.org/2000/svg" width="415" height="245" viewBox="0 0 415 245">
   <defs>
-    <linearGradient id="neonCyanIxa" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#00ffff;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#0066ff;stop-opacity:1" />
+    <linearGradient id="bgIxa" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811" />
+      <stop offset="100%" stop-color="#071926" />
     </linearGradient>
-    <linearGradient id="neonPurpleIxa" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#9900ff;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#ff00ff;stop-opacity:1" />
+    <linearGradient id="accentIxa" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#3b82f6" />
     </linearGradient>
-    <filter id="neonGlowIxa">
-      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+    <filter id="glowIxa">
+      <feGaussianBlur stdDeviation="2" result="blur" />
       <feMerge>
-        <feMergeNode in="coloredBlur"/>
-        <feMergeNode in="SourceGraphic"/>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
       </feMerge>
     </filter>
   </defs>
-  
-  <!-- Background -->
-  <rect width="600" height="300" fill="#000000" rx="12" stroke="#1a1a1a" stroke-width="1"/>
-  
-  <!-- Map route animation -->
-  <g stroke="url(#neonCyanIxa)" stroke-width="1.5" fill="none" filter="url(#neonGlowIxa)" opacity="0.6">
-    <circle cx="50" cy="50" r="4" fill="#00ffff"/>
-    <circle cx="150" cy="80" r="4" fill="#00ffff"/>
-    <circle cx="250" cy="60" r="4" fill="#00ffff"/>
-    <circle cx="350" cy="90" r="4" fill="#00ffff"/>
-    <circle cx="450" cy="70" r="4" fill="#00ffff"/>
-    <circle cx="550" cy="85" r="4" fill="#00ffff"/>
-    
-    <path d="M 50 50 L 150 80 L 250 60 L 350 90 L 450 70 L 550 85">
-      <animate attributeName="opacity" values="0.3;0.7;0.3" dur="3s" repeatCount="indefinite"/>
-    </path>
-  </g>
-  
-  <!-- Project name -->
-  <text x="20" y="130" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="url(#neonCyanIxa)" filter="url(#neonGlowIxa)">
-    ÍXA
-  </text>
-  <text x="20" y="155" font-family="Arial, sans-serif" font-size="12" fill="#e0e0e0">
-    Plataforma de Recomendación Turística Inteligente
-  </text>
-  
-  <!-- Description -->
-  <text x="20" y="180" font-family="Arial, sans-serif" font-size="11" fill="#a0a0a0">
-    Plataforma de recomendación turística para Isla Mujeres con
-  </text>
-  <text x="20" y="195" font-family="Arial, sans-serif" font-size="11" fill="#a0a0a0">
-    itinerarios personalizados y enfoque en turismo sustentable.
-  </text>
-  
-  <!-- Technologies -->
-  <text x="20" y="220" font-family="monospace" font-size="10" font-weight="bold" fill="url(#neonPurpleIxa)" filter="url(#neonGlowIxa)">
-    TECHNOLOGIES
-  </text>
-  <g font-family="monospace" font-size="9" fill="#a0a0a0">
-    <text x="20" y="238">Python</text>
-    <text x="80" y="238">FastAPI</text>
-    <text x="150" y="238">React</text>
-    <text x="210" y="238">MySQL</text>
-    <text x="270" y="238">Algorithms</text>
-    <text x="350" y="238">PWA</text>
-  </g>
-  
-  <!-- Methodology badge -->
-  <rect x="480" y="225" width="100" height="25" fill="#111111" rx="4" stroke="#1a1a1a" stroke-width="1"/>
-  <text x="530" y="242" text-anchor="middle" font-family="monospace" font-size="10" fill="#00ffff" filter="url(#neonGlowIxa)">
-    Scrum
-  </text>
-  
-  <!-- Animated border -->
-  <rect x="10" y="10" width="580" height="280" fill="none" stroke="url(#neonCyanIxa)" stroke-width="1" rx="10" opacity="0.2">
-    <animate attributeName="opacity" values="0.1;0.3;0.1" dur="4s" repeatCount="indefinite"/>
+
+  <rect width="415" height="245" rx="14" fill="url(#bgIxa)" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="0" y="0" width="415" height="4" rx="2" fill="url(#accentIxa)" />
+  <rect x="1" y="1" width="413" height="243" rx="13" fill="none" stroke="#06b6d4" stroke-width="1" stroke-opacity="0.28">
+    <animate attributeName="stroke-opacity" values="0.18;0.5;0.18" dur="3.5s" repeatCount="indefinite" />
   </rect>
+
+  <!-- Context & Role Badge -->
+  <text x="22" y="30" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" fill="#94a3b8" letter-spacing="0.8">
+    ESTADÍA PROFESIONAL • ISLA MUJERES, Q. ROO
+  </text>
+  <rect x="292" y="15" width="102" height="22" rx="11" fill="#082f49" stroke="#06b6d4" stroke-width="1" />
+  <text x="343" y="29.5" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="9" font-weight="bold" fill="#38bdf8">
+    ⚡ FULL STACK
+  </text>
+
+  <!-- Title & Tagline -->
+  <text x="22" y="62" font-family="'Segoe UI', 'Inter', sans-serif" font-size="22" font-weight="900" fill="url(#accentIxa)" filter="url(#glowIxa)">
+    ÍXA — Smart Tourism AI
+  </text>
+  <text x="22" y="81" font-family="'Segoe UI', 'Inter', sans-serif" font-size="11.5" font-weight="600" fill="#e2e8f0">
+    Plataforma de Recomendación Turística Inteligente (PWA)
+  </text>
+
+  <!-- Description & Highlights -->
+  <g font-family="'Segoe UI', 'Inter', sans-serif" font-size="11" fill="#94a3b8">
+    <text x="22" y="104">Aplicación web progresiva que genera itinerarios y recomendaciones</text>
+    <text x="22" y="120">personalizadas mediante algoritmos de IA y perfilado del visitante.</text>
+    <text x="22" y="142" fill="#cbd5e1"><tspan fill="#38bdf8">▹</tspan> Clasificación inteligente de perfil y generación de rutas</text>
+    <text x="22" y="158" fill="#cbd5e1"><tspan fill="#06b6d4">▹</tspan> Mapa turístico interactivo y enfoque en turismo sustentable</text>
+    <text x="22" y="174" fill="#cbd5e1"><tspan fill="#38bdf8">▹</tspan> Arquitectura API REST de alto rendimiento con FastAPI</text>
+  </g>
+
+  <line x1="22" y1="190" x2="393" y2="190" stroke="#1e293b" stroke-width="1" />
+
+  <!-- Tech Stack Pills -->
+  <g transform="translate(22, 202)" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" font-weight="bold">
+    <rect x="0" y="0" width="60" height="22" rx="5" fill="#0f172a" stroke="#38bdf8" stroke-width="0.8" />
+    <text x="30" y="14.5" text-anchor="middle" fill="#38bdf8">Python</text>
+
+    <rect x="66" y="0" width="64" height="22" rx="5" fill="#0f172a" stroke="#10b981" stroke-width="0.8" />
+    <text x="98" y="14.5" text-anchor="middle" fill="#10b981">FastAPI</text>
+
+    <rect x="136" y="0" width="54" height="22" rx="5" fill="#0f172a" stroke="#06b6d4" stroke-width="0.8" />
+    <text x="163" y="14.5" text-anchor="middle" fill="#06b6d4">React</text>
+
+    <rect x="196" y="0" width="76" height="22" rx="5" fill="#0f172a" stroke="#3b82f6" stroke-width="0.8" />
+    <text x="234" y="14.5" text-anchor="middle" fill="#60a5fa">TypeScript</text>
+
+    <rect x="278" y="0" width="54" height="22" rx="5" fill="#0f172a" stroke="#f59e0b" stroke-width="0.8" />
+    <text x="305" y="14.5" text-anchor="middle" fill="#fbbf24">MySQL</text>
+
+    <rect x="338" y="0" width="35" height="22" rx="5" fill="#0f172a" stroke="#a855f7" stroke-width="0.8" />
+    <text x="355.5" y="14.5" text-anchor="middle" fill="#c084fc">PWA</text>
+  </g>
 </svg>

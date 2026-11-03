@@ -1,81 +1,108 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260">
   <defs>
-    <linearGradient id="neonCyanTime" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#00ffff;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#0066ff;stop-opacity:1" />
+    <linearGradient id="timeBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811" />
+      <stop offset="100%" stop-color="#0a0f1d" />
     </linearGradient>
-    <linearGradient id="neonPurpleTime" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#9900ff;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#ff00ff;stop-opacity:1" />
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444" />
+      <stop offset="35%" stop-color="#10b981" />
+      <stop offset="70%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#a855f7" />
     </linearGradient>
-    <filter id="neonGlowTime">
-      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+    <filter id="nodeGlow">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
       <feMerge>
-        <feMergeNode in="coloredBlur"/>
-        <feMergeNode in="SourceGraphic"/>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
       </feMerge>
     </filter>
   </defs>
-  
-  <!-- Background -->
-  <rect width="600" height="250" fill="#000000" rx="8" stroke="#1a1a1a" stroke-width="1"/>
-  
-  <!-- Title -->
-  <text x="20" y="30" font-family="monospace" font-size="12" font-weight="bold" fill="#e0e0e0">
-    PROJECT EXPERIENCE
+
+  <rect width="840" height="260" rx="14" fill="url(#timeBg)" stroke="#1e293b" stroke-width="1.5" />
+
+  <!-- Header -->
+  <text x="28" y="34" font-family="'JetBrains Mono', Consolas, monospace" font-size="12.5" font-weight="bold" fill="#f8fafc" letter-spacing="1.2">
+    🚀 TRAYECTORIA &amp; EVOLUCIÓN EN PROYECTOS REALES
   </text>
-  
-  <!-- Timeline line -->
-  <line x1="80" y1="50" x2="80" y2="220" stroke="url(#neonCyanTime)" stroke-width="2" filter="url(#neonGlowTime)">
-    <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite"/>
-  </line>
-  
-  <!-- Project 1: ComuniAlert -->
-  <circle cx="80" cy="70" r="6" fill="#ff0066" filter="url(#neonGlowTime)">
-    <animate attributeName="opacity" values="0.8;1;0.8" dur="2s" repeatCount="indefinite"/>
-  </circle>
-  <text x="100" y="65" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ff0066" filter="url(#neonGlowTime)">
-    COMUNIALERT
+  <text x="812" y="34" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#38bdf8">
+    [2023 — 2026+]
   </text>
-  <text x="100" y="80" font-family="monospace" font-size="10" fill="#a0a0a0">
-    Technical Lead • Python • Kivy
+  <line x1="28" y1="48" x2="812" y2="48" stroke="#1e293b" stroke-width="1" />
+
+  <!-- Horizontal Connecting Line -->
+  <line x1="85" y1="120" x2="755" y2="120" stroke="url(#lineGrad)" stroke-width="3" filter="url(#nodeGlow)" />
+
+  <!-- Milestone 1: ComuniAlert -->
+  <g transform="translate(85, 120)">
+    <circle cx="0" cy="0" r="9" fill="#050811" stroke="#ef4444" stroke-width="3" filter="url(#nodeGlow)" />
+    <circle cx="0" cy="0" r="4" fill="#ef4444">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <rect x="-65" y="-54" width="130" height="34" rx="6" fill="#0f172a" stroke="#ef4444" stroke-width="1" />
+    <text x="0" y="-38" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="#fb7185">ComuniAlert</text>
+    <text x="0" y="-25" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#94a3b8">Líder de Proyecto</text>
+    <text x="0" y="28" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#cbd5e1" font-weight="bold">CETIS 23</text>
+    <text x="0" y="44" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#64748b">Python • Kivy • MySQL</text>
+  </g>
+
+  <!-- Milestone 2: EcoResiduos -->
+  <g transform="translate(252, 120)">
+    <circle cx="0" cy="0" r="9" fill="#050811" stroke="#10b981" stroke-width="3" filter="url(#nodeGlow)" />
+    <circle cx="0" cy="0" r="4" fill="#10b981">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.3s" repeatCount="indefinite" />
+    </circle>
+    <rect x="-68" y="-54" width="136" height="34" rx="6" fill="#0f172a" stroke="#10b981" stroke-width="1" />
+    <text x="0" y="-38" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="#34d399">EcoResiduos</text>
+    <text x="0" y="-25" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#94a3b8">Líder Técnico</text>
+    <text x="0" y="28" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#cbd5e1" font-weight="bold">Integradora UTVT</text>
+    <text x="0" y="44" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#64748b">React • GraphQL • Docker</text>
+  </g>
+
+  <!-- Milestone 3: Freelance (SolidarNutre & MuebleClick) -->
+  <g transform="translate(420, 120)">
+    <circle cx="0" cy="0" r="9" fill="#050811" stroke="#f59e0b" stroke-width="3" filter="url(#nodeGlow)" />
+    <circle cx="0" cy="0" r="4" fill="#f59e0b">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+    <rect x="-78" y="-54" width="156" height="34" rx="6" fill="#0f172a" stroke="#f59e0b" stroke-width="1" />
+    <text x="0" y="-38" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="#fbbf24">SolidarNutre &amp; MuebleClick</text>
+    <text x="0" y="-25" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#94a3b8">Full Stack Freelance</text>
+    <text x="0" y="28" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#cbd5e1" font-weight="bold">Clientes Reales</text>
+    <text x="0" y="44" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#64748b">Web + Mobile Sync • SQL</text>
+  </g>
+
+  <!-- Milestone 4: ÍXA -->
+  <g transform="translate(588, 120)">
+    <circle cx="0" cy="0" r="9" fill="#050811" stroke="#06b6d4" stroke-width="3" filter="url(#nodeGlow)" />
+    <circle cx="0" cy="0" r="4" fill="#06b6d4">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.9s" repeatCount="indefinite" />
+    </circle>
+    <rect x="-68" y="-54" width="136" height="34" rx="6" fill="#0f172a" stroke="#06b6d4" stroke-width="1" />
+    <text x="0" y="-38" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="#38bdf8">Plataforma ÍXA</text>
+    <text x="0" y="-25" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#94a3b8">Software Developer</text>
+    <text x="0" y="28" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#cbd5e1" font-weight="bold">Estadía Isla Mujeres</text>
+    <text x="0" y="44" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#64748b">FastAPI • React • IA PWA</text>
+  </g>
+
+  <!-- Milestone 5: IdeaForge AI -->
+  <g transform="translate(755, 120)">
+    <circle cx="0" cy="0" r="9" fill="#050811" stroke="#a855f7" stroke-width="3" filter="url(#nodeGlow)" />
+    <circle cx="0" cy="0" r="4" fill="#a855f7">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite" />
+    </circle>
+    <rect x="-68" y="-54" width="136" height="34" rx="6" fill="#0f172a" stroke="#a855f7" stroke-width="1" />
+    <text x="0" y="-38" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="#c084fc">IdeaForge AI</text>
+    <text x="0" y="-25" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#94a3b8">AI System Architect</text>
+    <text x="0" y="28" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#cbd5e1" font-weight="bold">Producción 2026</text>
+    <text x="0" y="44" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="9.5" fill="#64748b">TS • React • AI Research</text>
+  </g>
+
+  <line x1="28" y1="194" x2="812" y2="194" stroke="#1e293b" stroke-width="1" />
+
+  <!-- Bottom Summary Banner -->
+  <rect x="28" y="206" width="784" height="36" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+  <text x="420" y="228" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" fill="#cbd5e1">
+    <tspan fill="#ef4444" font-weight="bold">METODOLOGÍAS &amp; ENFOQUE:</tspan> Scrum • Arquitectura Limpia • Liderazgo Técnico • Diseño Centrado en el Usuario
   </text>
-  
-  <!-- Project 2: EcoResiduos -->
-  <circle cx="80" cy="120" r="6" fill="#00ff66" filter="url(#neonGlowTime)">
-    <animate attributeName="opacity" values="0.8;1;0.8" dur="2.5s" repeatCount="indefinite"/>
-  </circle>
-  <text x="100" y="115" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#00ff66" filter="url(#neonGlowTime)">
-    ECORESIDUOS
-  </text>
-  <text x="100" y="130" font-family="monospace" font-size="10" fill="#a0a0a0">
-    Technical Lead • React • Node.js • GraphQL
-  </text>
-  
-  <!-- Project 3: ÍXA -->
-  <circle cx="80" cy="170" r="6" fill="#00ffff" filter="url(#neonGlowTime)">
-    <animate attributeName="opacity" values="0.8;1;0.8" dur="3s" repeatCount="indefinite"/>
-  </circle>
-  <text x="100" y="165" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#00ffff" filter="url(#neonGlowTime)">
-    ÍXA
-  </text>
-  <text x="100" y="180" font-family="monospace" font-size="10" fill="#a0a0a0">
-    Software Development • Python • FastAPI • React
-  </text>
-  
-  <!-- Software Development section -->
-  <circle cx="80" cy="210" r="5" fill="url(#neonPurpleTime)" filter="url(#neonGlowTime)">
-    <animate attributeName="opacity" values="0.7;1;0.7" dur="3.5s" repeatCount="indefinite"/>
-  </circle>
-  <text x="100" y="205" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="url(#neonPurpleTime)" filter="url(#neonGlowTime)">
-    SOFTWARE DEVELOPMENT
-  </text>
-  <text x="100" y="220" font-family="monospace" font-size="10" fill="#a0a0a0">
-    All Projects • Full Stack Development
-  </text>
-  
-  <!-- Animated border -->
-  <rect x="5" y="5" width="590" height="240" fill="none" stroke="url(#neonCyanTime)" stroke-width="1" rx="6" opacity="0.2">
-    <animate attributeName="opacity" values="0.1;0.3;0.1" dur="4s" repeatCount="indefinite"/>
-  </rect>
 </svg>

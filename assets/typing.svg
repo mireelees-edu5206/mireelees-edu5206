@@ -1,46 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="80" viewBox="0 0 600 80">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="64" viewBox="0 0 840 64">
   <defs>
-    <linearGradient id="neonCyanType" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#00ffff;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#0066ff;stop-opacity:1" />
+    <linearGradient id="barBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050811" />
+      <stop offset="50%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#050811" />
     </linearGradient>
-    <linearGradient id="neonPurpleType" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#9900ff;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#ff00ff;stop-opacity:1" />
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="50%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#ef4444" />
     </linearGradient>
-    <filter id="neonGlowType">
-      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+    <filter id="textGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="1.8" result="blur" />
       <feMerge>
-        <feMergeNode in="coloredBlur"/>
-        <feMergeNode in="SourceGraphic"/>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
       </feMerge>
     </filter>
   </defs>
-  
-  <!-- Background -->
-  <rect width="600" height="80" fill="#000000" rx="8" stroke="#1a1a1a" stroke-width="1"/>
-  
-  <!-- Typing text with cursor animation -->
-  <text x="20" y="48" font-family="monospace" font-size="18" fill="url(#neonCyanType)" filter="url(#neonGlowType)">
-    <tspan>SOFTWARE DEVELOPER</tspan>
-    <animate attributeName="opacity" values="1;0;1" dur="3s" repeatCount="indefinite"/>
-  </text>
-  
-  <text x="20" y="48" font-family="monospace" font-size="18" fill="url(#neonPurpleType)" filter="url(#neonGlowType)" opacity="0">
-    <tspan>FULL STACK DEVELOPMENT</tspan>
-    <animate attributeName="opacity" values="0;1;0" dur="3s" begin="1s" repeatCount="indefinite"/>
-  </text>
-  
-  <text x="20" y="48" font-family="monospace" font-size="18" fill="#00ff66" filter="url(#neonGlowType)" opacity="0">
-    <tspan>MULTIPLATFORM DEVELOPMENT</tspan>
-    <animate attributeName="opacity" values="0;1;0" dur="3s" begin="2s" repeatCount="indefinite"/>
-  </text>
-  
-  <!-- Cursor -->
-  <rect x="320" y="30" width="2" height="20" fill="#00ffff" filter="url(#neonGlowType)">
-    <animate attributeName="opacity" values="1;0;1" dur="0.6s" repeatCount="indefinite"/>
-  </rect>
-  
-  <!-- Decorative line -->
-  <line x1="20" y1="60" x2="580" y2="60" stroke="#1a1a1a" stroke-width="1"/>
+
+  <!-- Terminal Bar Container -->
+  <rect width="840" height="64" rx="12" fill="url(#barBg)" />
+  <rect x="1" y="1" width="838" height="62" rx="11" fill="none" stroke="url(#borderGrad)" stroke-width="1.2" stroke-opacity="0.45" />
+
+  <!-- Terminal Prompt Prefix -->
+  <g font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="13" font-weight="bold">
+    <rect x="16" y="16" width="115" height="32" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+    <text x="28" y="36.5" fill="#ef4444">edu@dev</text>
+    <text x="84" y="36.5" fill="#64748b">:</text>
+    <text x="92" y="36.5" fill="#38bdf8">~$</text>
+  </g>
+
+  <!-- Rotating Messages -->
+  <g font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="14.5" font-weight="bold" filter="url(#textGlow)">
+    <text x="148" y="37" fill="#38bdf8" opacity="0">
+      Full Stack Developer — React • TypeScript • Python • FastAPI
+      <animate attributeName="opacity" values="1;1;0;0;0;0;0;0;1" keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1" dur="12s" repeatCount="indefinite" />
+    </text>
+
+    <text x="148" y="37" fill="#f43f5e" opacity="0">
+      Technical Project Lead — Arquitectura de Software &amp; Equipos
+      <animate attributeName="opacity" values="0;0;1;1;0;0;0;0;0" keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1" dur="12s" repeatCount="indefinite" />
+    </text>
+
+    <text x="148" y="37" fill="#a855f7" opacity="0">
+      Multiplatform Engineer — Web Apps, PWAs &amp; React Native
+      <animate attributeName="opacity" values="0;0;0;0;1;1;0;0;0" keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1" dur="12s" repeatCount="indefinite" />
+    </text>
+
+    <text x="148" y="37" fill="#10b981" opacity="0">
+      Building Real-World AI, GraphQL &amp; Cloud-Ready Systems
+      <animate attributeName="opacity" values="0;0;0;0;0;0;1;1;0" keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1" dur="12s" repeatCount="indefinite" />
+    </text>
+  </g>
+
+  <!-- Right Side Telemetry Indicator -->
+  <g font-family="'JetBrains Mono', Consolas, monospace" font-size="10">
+    <rect x="720" y="19" width="102" height="26" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1" />
+    <circle cx="735" cy="32" r="3.5" fill="#38bdf8">
+      <animate attributeName="opacity" values="1;0.2;1" dur="0.9s" repeatCount="indefinite" />
+    </circle>
+    <text x="746" y="35.5" fill="#94a3b8" font-weight="bold">UTF-8 • ZSH</text>
+  </g>
 </svg>

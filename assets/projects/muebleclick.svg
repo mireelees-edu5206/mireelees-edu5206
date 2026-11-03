@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="415" height="245" viewBox="0 0 415 245">
+  <defs>
+    <linearGradient id="bgMueble" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811" />
+      <stop offset="100%" stop-color="#1c1608" />
+    </linearGradient>
+    <linearGradient id="accentMueble" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#ef4444" />
+    </linearGradient>
+    <filter id="glowMueble">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="415" height="245" rx="14" fill="url(#bgMueble)" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="0" y="0" width="415" height="4" rx="2" fill="url(#accentMueble)" />
+  <rect x="1" y="1" width="413" height="243" rx="13" fill="none" stroke="#f59e0b" stroke-width="1" stroke-opacity="0.28">
+    <animate attributeName="stroke-opacity" values="0.18;0.5;0.18" dur="3.5s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Context & Role Badge -->
+  <text x="22" y="30" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" fill="#94a3b8" letter-spacing="0.8">
+    PROYECTO CLIENTE REAL • E-COMMERCE SYNC
+  </text>
+  <rect x="282" y="15" width="112" height="22" rx="11" fill="#332006" stroke="#f59e0b" stroke-width="1" />
+  <text x="338" y="29.5" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="9" font-weight="bold" fill="#fbbf24">
+    💼 FREELANCE DEV
+  </text>
+
+  <!-- Title & Tagline -->
+  <text x="22" y="62" font-family="'Segoe UI', 'Inter', sans-serif" font-size="22" font-weight="900" fill="url(#accentMueble)" filter="url(#glowMueble)">
+    MuebleClick
+  </text>
+  <text x="22" y="81" font-family="'Segoe UI', 'Inter', sans-serif" font-size="11.5" font-weight="600" fill="#e2e8f0">
+    Ecosistema Web + App Móvil desde Cero con Sincronización
+  </text>
+
+  <!-- Description & Highlights -->
+  <g font-family="'Segoe UI', 'Inter', sans-serif" font-size="11" fill="#94a3b8">
+    <text x="22" y="104">Modernización de plataforma web y creación desde cero de su</text>
+    <text x="22" y="120">aplicación móvil conectada a una base de datos centralizada.</text>
+    <text x="22" y="142" fill="#cbd5e1"><tspan fill="#fbbf24">▹</tspan> Desarrollo desde cero de la versión móvil multiplataforma</text>
+    <text x="22" y="158" fill="#cbd5e1"><tspan fill="#ef4444">▹</tspan> Sincronización en tiempo real entre plataforma Web y App</text>
+    <text x="22" y="174" fill="#cbd5e1"><tspan fill="#fbbf24">▹</tspan> Modelado relacional avanzado y procedimientos en PostgreSQL</text>
+  </g>
+
+  <line x1="22" y1="190" x2="393" y2="190" stroke="#1e293b" stroke-width="1" />
+
+  <!-- Tech Stack Pills -->
+  <g transform="translate(22, 202)" font-family="'JetBrains Mono', Consolas, monospace" font-size="9.5" font-weight="bold">
+    <rect x="0" y="0" width="84" height="22" rx="5" fill="#0f172a" stroke="#38bdf8" stroke-width="0.8" />
+    <text x="42" y="14.5" text-anchor="middle" fill="#38bdf8">React Native</text>
+
+    <rect x="90" y="0" width="76" height="22" rx="5" fill="#0f172a" stroke="#06b6d4" stroke-width="0.8" />
+    <text x="128" y="14.5" text-anchor="middle" fill="#06b6d4">TypeScript</text>
+
+    <rect x="172" y="0" width="78" height="22" rx="5" fill="#0f172a" stroke="#f59e0b" stroke-width="0.8" />
+    <text x="211" y="14.5" text-anchor="middle" fill="#fbbf24">PostgreSQL</text>
+
+    <rect x="256" y="0" width="68" height="22" rx="5" fill="#0f172a" stroke="#10b981" stroke-width="0.8" />
+    <text x="290" y="14.5" text-anchor="middle" fill="#34d399">REST API</text>
+  </g>
+</svg>

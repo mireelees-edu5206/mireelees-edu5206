@@ -13,7 +13,7 @@ def generate_info_card(output_path='info-card.svg'):
     username = 'mireelees-edu5206'
     full_name = 'Brayan Eduardo Heras Mireles'
     role = 'Software Engineering Student'
-    detail = 'Web & Mobile App Developer'
+    detail = 'Web &amp; Mobile App Developer'
     
     # Stack técnico
     os = 'GitHub Dark'
@@ -45,7 +45,7 @@ def generate_info_card(output_path='info-card.svg'):
     line_height = 22
     padding = 20
     svg_width = 500
-    svg_height = 400
+    svg_height = 480
     
     # Iniciar SVG
     svg_content = f'''<?xml version="1.0" encoding="UTF-8"?>

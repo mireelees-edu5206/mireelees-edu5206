@@ -10,7 +10,13 @@ import json
 import os
 from datetime import datetime, timedelta
 
-def render_heatmap_svg(input_path='data/contributions.json', output_path='contrib-heatmap.svg'):
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+def render_heatmap_svg(input_path=None, output_path=None):
+    if input_path is None:
+        input_path = os.path.join(BASE_DIR, 'data', 'contributions.json')
+    if output_path is None:
+        output_path = os.path.join(BASE_DIR, 'contrib-heatmap.svg')
     """
     Renderiza el mapa de calor de contribuciones en SVG.
     
@@ -76,17 +82,19 @@ def render_heatmap_svg(input_path='data/contributions.json', output_path='contri
         fill: #8b949e;
       }}
       .title {{
-        font-family: 'Consolas', monospace;
+        font-family: 'JetBrains Mono', 'Consolas', monospace;
         font-size: 12px;
-        fill: #c9d1d9;
+        font-weight: bold;
+        fill: #f8fafc;
+        letter-spacing: 1px;
       }}
     </style>
   </defs>
-  <rect width="100%" height="100%" fill="#0d1117" rx="8"/>
+  <rect width="100%" height="100%" fill="#050811" rx="14" stroke="#1e293b" stroke-width="1.5"/>
 '''
     
     # Agregar título
-    svg_content += f'  <text x="{padding}" y="{padding - 5}" class="title">Contributions (last year)</text>\n'
+    svg_content += f'  <text x="24" y="26" class="title">⚡ GITHUB CONTRIBUTION MATRIX // ACTIVIDAD ANUAL</text>\n'
     
     # Labels de días
     day_labels = ['', 'Mon', '', 'Wed', '', 'Fri', '']

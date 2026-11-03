@@ -17,14 +17,16 @@
         fill: #8b949e;
       }
       .title {
-        font-family: 'Consolas', monospace;
+        font-family: 'JetBrains Mono', 'Consolas', monospace;
         font-size: 12px;
-        fill: #c9d1d9;
+        font-weight: bold;
+        fill: #f8fafc;
+        letter-spacing: 1px;
       }
     </style>
   </defs>
-  <rect width="100%" height="100%" fill="#0d1117" rx="8"/>
-  <text x="20" y="15" class="title">Contributions (last year)</text>
+  <rect width="100%" height="100%" fill="#050811" rx="14" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="24" y="26" class="title">⚡ GITHUB CONTRIBUTION MATRIX // ACTIVIDAD ANUAL</text>
   <text x="15" y="77" class="day-label" text-anchor="end">Mon</text>
   <text x="15" y="107" class="day-label" text-anchor="end">Wed</text>
   <text x="15" y="137" class="day-label" text-anchor="end">Fri</text>

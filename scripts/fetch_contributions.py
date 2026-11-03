@@ -11,7 +11,11 @@ import json
 import os
 from datetime import datetime, timedelta
 
-def fetch_contributions(username='eledu', output_path='data/contributions.json'):
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+def fetch_contributions(username='mireelees-edu5206', output_path=None):
+    if output_path is None:
+        output_path = os.path.join(BASE_DIR, 'data', 'contributions.json')
     """
     Obtiene contribuciones de GitHub mediante web scraping.
     

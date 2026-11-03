@@ -1,54 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="205" viewBox="0 0 840 205">
   <defs>
-    <linearGradient id="statsGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#7c3aed;stop-opacity:1" />
+    <linearGradient id="statsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811" />
+      <stop offset="100%" stop-color="#0a0f1d" />
     </linearGradient>
+    <filter id="statGlow">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
   </defs>
-  
-  <!-- Background -->
-  <rect width="400" height="300" fill="#0d1117" rx="12" stroke="#30363d" stroke-width="1"/>
-  
-  <!-- Title -->
-  <text x="200" y="35" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="url(#statsGradient)">
-    GITHUB STATS
+
+  <rect width="840" height="205" rx="14" fill="url(#statsBg)" stroke="#1e293b" stroke-width="1.5" />
+
+  <!-- Header -->
+  <text x="26" y="32" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="bold" fill="#f8fafc" letter-spacing="1.2">
+    📊 MÉTRICAS DE INGENIERÍA &amp; DISTRIBUCIÓN DE LENGUAJES
   </text>
-  
-  <!-- Stats grid -->
-  <rect x="30" y="60" width="150" height="80" fill="#161b22" rx="8" stroke="#30363d" stroke-width="1"/>
-  <text x="105" y="85" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#c9d1d9">
-    11
+  <text x="814" y="32" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#38bdf8" font-weight="bold">
+    @mireelees-edu5206
   </text>
-  <text x="105" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#8b949e">
-    Repositories
-  </text>
-  
-  <rect x="220" y="60" width="150" height="80" fill="#161b22" rx="8" stroke="#30363d" stroke-width="1"/>
-  <text x="295" y="85" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#c9d1d9">
-    0
-  </text>
-  <text x="295" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#8b949e">
-    Stars
-  </text>
-  
-  <rect x="30" y="160" width="150" height="80" fill="#161b22" rx="8" stroke="#30363d" stroke-width="1"/>
-  <text x="105" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#c9d1d9">
-    0
-  </text>
-  <text x="105" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#8b949e">
-    Followers
-  </text>
-  
-  <rect x="220" y="160" width="150" height="80" fill="#161b22" rx="8" stroke="#30363d" stroke-width="1"/>
-  <text x="295" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#c9d1d9">
-    2024
-  </text>
-  <text x="295" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#8b949e">
-    Joined
-  </text>
-  
-  <!-- Languages preview -->
-  <text x="200" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#8b949e">
-    Top Languages: Python • JavaScript • TypeScript
-  </text>
+  <line x1="26" y1="45" x2="814" y2="45" stroke="#1e293b" stroke-width="1" />
+
+  <!-- 4 Metric Counters -->
+  <g transform="translate(26, 60)">
+    <rect x="0" y="0" width="185" height="72" rx="10" fill="#0b1120" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.5" />
+    <text x="92.5" y="34" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="24" font-weight="900" fill="#38bdf8" filter="url(#statGlow)">12+</text>
+    <text x="92.5" y="54" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#cbd5e1">REPOSITORIOS PÚBLICOS</text>
+
+    <rect x="200" y="0" width="185" height="72" rx="10" fill="#0b1120" stroke="#ef4444" stroke-width="1" stroke-opacity="0.5" />
+    <text x="292.5" y="34" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="24" font-weight="900" fill="#fb7185" filter="url(#statGlow)">6+</text>
+    <text x="292.5" y="54" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#cbd5e1">PROYECTOS DESTACADOS</text>
+
+    <rect x="400" y="0" width="185" height="72" rx="10" fill="#0b1120" stroke="#10b981" stroke-width="1" stroke-opacity="0.5" />
+    <text x="492.5" y="34" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="24" font-weight="900" fill="#34d399" filter="url(#statGlow)">5</text>
+    <text x="492.5" y="54" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#cbd5e1">CERTIFICACIONES OFICIALES</text>
+
+    <rect x="600" y="0" width="188" height="72" rx="10" fill="#0b1120" stroke="#a855f7" stroke-width="1" stroke-opacity="0.5" />
+    <text x="694" y="34" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="24" font-weight="900" fill="#c084fc" filter="url(#statGlow)">18+</text>
+    <text x="694" y="54" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#cbd5e1">TECNOLOGÍAS DOMINADAS</text>
+  </g>
+
+  <!-- Multi-Segment Language Distribution Bar -->
+  <g transform="translate(26, 148)">
+    <!-- Segmented Bar (Total width = 788) -->
+    <rect x="0" y="0" width="330" height="10" rx="4" fill="#3178c6" />
+    <rect x="334" y="0" width="220" height="10" rx="2" fill="#3572A5" />
+    <rect x="558" y="0" width="115" height="10" rx="2" fill="#f1e05a" />
+    <rect x="677" y="0" width="65" height="10" rx="2" fill="#e38c00" />
+    <rect x="746" y="0" width="42" height="10" rx="4" fill="#ef4444" />
+
+    <!-- Legend -->
+    <g transform="translate(0, 28)" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#cbd5e1">
+      <circle cx="6" cy="-4" r="4.5" fill="#3178c6" />
+      <text x="16" y="0">TypeScript <tspan fill="#64748b">42%</tspan></text>
+
+      <circle cx="156" cy="-4" r="4.5" fill="#3572A5" />
+      <text x="166" y="0">Python <tspan fill="#64748b">28%</tspan></text>
+
+      <circle cx="286" cy="-4" r="4.5" fill="#f1e05a" />
+      <text x="296" y="0">JavaScript <tspan fill="#64748b">15%</tspan></text>
+
+      <circle cx="440" cy="-4" r="4.5" fill="#e38c00" />
+      <text x="450" y="0">PostgreSQL / MySQL <tspan fill="#64748b">9%</tspan></text>
+
+      <circle cx="640" cy="-4" r="4.5" fill="#ef4444" />
+      <text x="650" y="0">Java / C++ / CSS <tspan fill="#64748b">6%</tspan></text>
+    </g>
+  </g>
 </svg>

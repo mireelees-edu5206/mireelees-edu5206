@@ -1,83 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="200" viewBox="0 0 600 200">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="175" viewBox="0 0 840 175">
   <defs>
-    <linearGradient id="neonCyanLearn" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#00ffff;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#0066ff;stop-opacity:1" />
+    <linearGradient id="learnBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811" />
+      <stop offset="100%" stop-color="#0a0f1d" />
     </linearGradient>
-    <linearGradient id="neonPurpleLearn" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#9900ff;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#ff00ff;stop-opacity:1" />
-    </linearGradient>
-    <filter id="neonGlowLearn">
-      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
-      <feMerge>
-        <feMergeNode in="coloredBlur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
   </defs>
-  
-  <!-- Background -->
-  <rect width="600" height="200" fill="#000000" rx="8" stroke="#1a1a1a" stroke-width="1"/>
-  
-  <!-- Title -->
-  <text x="20" y="30" font-family="monospace" font-size="12" font-weight="bold" fill="#e0e0e0">
-    CURRENTLY LEARNING
+
+  <rect width="840" height="175" rx="14" fill="url(#learnBg)" stroke="#1e293b" stroke-width="1.5" />
+
+  <text x="26" y="32" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="bold" fill="#f8fafc" letter-spacing="1.2">
+    🧠 ENFOQUE ACTUAL &amp; ÁREAS DE ESPECIALIZACIÓN CONTINUA
   </text>
-  
-  <!-- Learning Cards -->
-  <rect x="20" y="50" width="130" height="50" fill="#111111" rx="4" stroke="#1a1a1a" stroke-width="1">
-    <animate attributeName="stroke" values="#1a1a1a;#00ffff;#1a1a1a" dur="3s" repeatCount="indefinite"/>
-  </rect>
-  <text x="85" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#e0e0e0">
-    FULL STACK
+  <text x="814" y="32" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#a855f7" font-weight="bold">
+    ROADMAP // 2026
   </text>
-  
-  <rect x="170" y="50" width="130" height="50" fill="#111111" rx="4" stroke="#1a1a1a" stroke-width="1">
-    <animate attributeName="stroke" values="#1a1a1a;#00ffff;#1a1a1a" dur="3.5s" repeatCount="indefinite"/>
-  </rect>
-  <text x="235" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#e0e0e0">
-    ARCHITECTURE
-  </text>
-  
-  <rect x="320" y="50" width="130" height="50" fill="#111111" rx="4" stroke="#1a1a1a" stroke-width="1">
-    <animate attributeName="stroke" values="#1a1a1a;#00ffff;#1a1a1a" dur="4s" repeatCount="indefinite"/>
-  </rect>
-  <text x="385" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#e0e0e0">
-    AI / ML
-  </text>
-  
-  <rect x="470" y="50" width="110" height="50" fill="#111111" rx="4" stroke="#1a1a1a" stroke-width="1">
-    <animate attributeName="stroke" values="#1a1a1a;#00ffff;#1a1a1a" dur="4.5s" repeatCount="indefinite"/>
-  </rect>
-  <text x="525" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#e0e0e0">
-    APIs
-  </text>
-  
-  <!-- Second row -->
-  <rect x="20" y="120" width="170" height="50" fill="#111111" rx="4" stroke="#1a1a1a" stroke-width="1">
-    <animate attributeName="stroke" values="#1a1a1a;#9900ff;#1a1a1a" dur="3.2s" repeatCount="indefinite"/>
-  </rect>
-  <text x="105" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#e0e0e0">
-    MULTIPLATFORM
-  </text>
-  
-  <rect x="210" y="120" width="170" height="50" fill="#111111" rx="4" stroke="#1a1a1a" stroke-width="1">
-    <animate attributeName="stroke" values="#1a1a1a;#9900ff;#1a1a1a" dur="3.8s" repeatCount="indefinite"/>
-  </rect>
-  <text x="295" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#e0e0e0">
-    DATABASES
-  </text>
-  
-  <rect x="400" y="120" width="180" height="50" fill="#111111" rx="4" stroke="#1a1a1a" stroke-width="1">
-    <animate attributeName="stroke" values="#1a1a1a;#9900ff;#1a1a1a" dur="4.2s" repeatCount="indefinite"/>
-  </rect>
-  <text x="490" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#e0e0e0">
-    SYSTEM DESIGN
-  </text>
-  
-  <!-- Animated border -->
-  <rect x="5" y="5" width="590" height="190" fill="none" stroke="url(#neonCyanLearn)" stroke-width="1" rx="6" opacity="0.2">
-    <animate attributeName="opacity" values="0.1;0.3;0.1" dur="4s" repeatCount="indefinite"/>
-  </rect>
+  <line x1="26" y1="45" x2="814" y2="45" stroke="#1e293b" stroke-width="1" />
+
+  <!-- 4 Specialization Pillars -->
+  <g transform="translate(26, 60)">
+    <!-- Pillar 1 -->
+    <rect x="0" y="0" width="188" height="96" rx="10" fill="#0b1120" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.55">
+      <animate attributeName="stroke-opacity" values="0.3;0.8;0.3" dur="3s" repeatCount="indefinite" />
+    </rect>
+    <text x="16" y="25" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="bold" fill="#38bdf8">01 // FULL STACK ARCH</text>
+    <text x="16" y="46" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="bold" fill="#f8fafc">Sistemas Escalables</text>
+    <text x="16" y="64" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94a3b8">Clean Architecture, SSR,</text>
+    <text x="16" y="79" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94a3b8">Microservicios &amp; Docker</text>
+
+    <!-- Pillar 2 -->
+    <rect x="198" y="0" width="188" height="96" rx="10" fill="#0b1120" stroke="#a855f7" stroke-width="1" stroke-opacity="0.55">
+      <animate attributeName="stroke-opacity" values="0.3;0.8;0.3" dur="3.5s" repeatCount="indefinite" />
+    </rect>
+    <text x="214" y="25" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="bold" fill="#c084fc">02 // APPLIED AI &amp; LLMs</text>
+    <text x="214" y="46" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="bold" fill="#f8fafc">Agentes &amp; Sistemas IA</text>
+    <text x="214" y="64" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94a3b8">Integración de LLMs, RAG,</text>
+    <text x="214" y="79" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94a3b8">Recomendación &amp; Datos</text>
+
+    <!-- Pillar 3 -->
+    <rect x="396" y="0" width="188" height="96" rx="10" fill="#0b1120" stroke="#ef4444" stroke-width="1" stroke-opacity="0.55">
+      <animate attributeName="stroke-opacity" values="0.3;0.8;0.3" dur="4s" repeatCount="indefinite" />
+    </rect>
+    <text x="412" y="25" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="bold" fill="#fb7185">03 // MULTIPLATFORM</text>
+    <text x="412" y="46" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="bold" fill="#f8fafc">Mobile &amp; PWA Apps</text>
+    <text x="412" y="64" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94a3b8">React Native, Expo,</text>
+    <text x="412" y="79" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94a3b8">Sincronización Offline/Cloud</text>
+
+    <!-- Pillar 4 -->
+    <rect x="594" y="0" width="194" height="96" rx="10" fill="#0b1120" stroke="#10b981" stroke-width="1" stroke-opacity="0.55">
+      <animate attributeName="stroke-opacity" values="0.3;0.8;0.3" dur="4.5s" repeatCount="indefinite" />
+    </rect>
+    <text x="610" y="25" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="bold" fill="#34d399">04 // BACKEND &amp; DATA</text>
+    <text x="610" y="46" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="bold" fill="#f8fafc">APIs de Alto Rendimiento</text>
+    <text x="610" y="64" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94a3b8">FastAPI, GraphQL, Apollo,</text>
+    <text x="610" y="79" font-family="'Segoe UI', sans-serif" font-size="10" fill="#94a3b8">PostgreSQL &amp; Seguridad</text>
+  </g>
 </svg>

@@ -25,14 +25,10 @@ jobs:
           pip install -r scripts/requirements.txt
       
       - name: Fetch contributions
-        run: |
-          cd scripts
-          python fetch_contributions.py
+        run: python scripts/fetch_contributions.py
       
       - name: Render heatmap SVG
-        run: |
-          cd scripts
-          python render_heatmap_svg.py
+        run: python scripts/render_heatmap_svg.py
       
       - name: Commit and push changes
         uses: stefanzweifel/git-auto-commit-action@v5

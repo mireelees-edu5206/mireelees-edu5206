@@ -1,74 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="150" viewBox="0 0 600 150">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="235" viewBox="0 0 840 235">
   <defs>
-    <linearGradient id="neonCyanCert" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#00ffff;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#0066ff;stop-opacity:1" />
+    <linearGradient id="certBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811" />
+      <stop offset="100%" stop-color="#0a0f1d" />
     </linearGradient>
-    <filter id="neonGlowCert">
-      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+    <filter id="certGlow">
+      <feGaussianBlur stdDeviation="1.8" result="blur" />
       <feMerge>
-        <feMergeNode in="coloredBlur"/>
-        <feMergeNode in="SourceGraphic"/>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
       </feMerge>
     </filter>
   </defs>
-  
-  <!-- Background -->
-  <rect width="600" height="150" fill="#000000" rx="8" stroke="#1a1a1a" stroke-width="1"/>
-  
-  <!-- Title -->
-  <text x="20" y="30" font-family="monospace" font-size="12" font-weight="bold" fill="#e0e0e0">
-    CERTIFICATIONS
+
+  <rect width="840" height="235" rx="14" fill="url(#certBg)" stroke="#1e293b" stroke-width="1.5" />
+
+  <!-- Header -->
+  <text x="26" y="32" font-family="'JetBrains Mono', Consolas, monospace" font-size="12.5" font-weight="bold" fill="#f8fafc" letter-spacing="1.2">
+    🏅 CERTIFICACIONES OFICIALES &amp; ACREDITACIONES
   </text>
-  
-  <!-- Divider -->
-  <line x1="20" y1="45" x2="580" y2="45" stroke="#1a1a1a" stroke-width="1"/>
-  
-  <!-- Placeholder cards -->
-  <rect x="20" y="60" width="170" height="70" fill="#111111" rx="4" stroke="#1a1a1a" stroke-width="1"/>
-  <text x="105" y="85" text-anchor="middle" font-family="monospace" font-size="10" fill="#808080">
-    CERTIFICATION
+  <text x="814" y="32" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" fill="#10b981" font-weight="bold">
+    ✓ 5 VERIFICADAS
   </text>
-  <text x="105" y="100" text-anchor="middle" font-family="monospace" font-size="9" fill="#606060">
-    NAME
-  </text>
-  <text x="105" y="115" text-anchor="middle" font-family="monospace" font-size="9" fill="#606060">
-    INSTITUTION
-  </text>
-  <text x="105" y="125" text-anchor="middle" font-family="monospace" font-size="8" fill="#404040">
-    YEAR
-  </text>
-  
-  <rect x="210" y="60" width="170" height="70" fill="#111111" rx="4" stroke="#1a1a1a" stroke-width="1"/>
-  <text x="295" y="85" text-anchor="middle" font-family="monospace" font-size="10" fill="#808080">
-    CERTIFICATION
-  </text>
-  <text x="295" y="100" text-anchor="middle" font-family="monospace" font-size="9" fill="#606060">
-    NAME
-  </text>
-  <text x="295" y="115" text-anchor="middle" font-family="monospace" font-size="9" fill="#606060">
-    INSTITUTION
-  </text>
-  <text x="295" y="125" text-anchor="middle" font-family="monospace" font-size="8" fill="#404040">
-    YEAR
-  </text>
-  
-  <rect x="400" y="60" width="180" height="70" fill="#111111" rx="4" stroke="#1a1a1a" stroke-width="1"/>
-  <text x="490" y="85" text-anchor="middle" font-family="monospace" font-size="10" fill="#808080">
-    CERTIFICATION
-  </text>
-  <text x="490" y="100" text-anchor="middle" font-family="monospace" font-size="9" fill="#606060">
-    NAME
-  </text>
-  <text x="490" y="115" text-anchor="middle" font-family="monospace" font-size="9" fill="#606060">
-    INSTITUTION
-  </text>
-  <text x="490" y="125" text-anchor="middle" font-family="monospace" font-size="8" fill="#404040">
-    YEAR
-  </text>
-  
-  <!-- Animated border -->
-  <rect x="5" y="5" width="590" height="140" fill="none" stroke="url(#neonCyanCert)" stroke-width="1" rx="6" opacity="0.2">
-    <animate attributeName="opacity" values="0.1;0.3;0.1" dur="4s" repeatCount="indefinite"/>
-  </rect>
+  <line x1="26" y1="46" x2="814" y2="46" stroke="#1e293b" stroke-width="1" />
+
+  <!-- Row 1: 3 Cards -->
+  <!-- Card 1: CCNA SRWE -->
+  <g transform="translate(26, 60)">
+    <rect width="252" height="74" rx="10" fill="#0b1120" stroke="#06b6d4" stroke-width="1" stroke-opacity="0.55" />
+    <rect x="0" y="0" width="4" height="74" rx="2" fill="#06b6d4" />
+    <rect x="14" y="12" width="48" height="18" rx="4" fill="#082f49" stroke="#06b6d4" stroke-width="0.8" />
+    <text x="38" y="24" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8.5" font-weight="bold" fill="#38bdf8">CISCO</text>
+    <text x="238" y="24" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#64748b">Abr 2025</text>
+    <text x="14" y="44" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="#f8fafc">CCNA: Switching, Routing &amp;</text>
+    <text x="14" y="59" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="#38bdf8">Wireless Essentials</text>
+  </g>
+
+  <!-- Card 2: CCNA Intro -->
+  <g transform="translate(294, 60)">
+    <rect width="252" height="74" rx="10" fill="#0b1120" stroke="#3b82f6" stroke-width="1" stroke-opacity="0.55" />
+    <rect x="0" y="0" width="4" height="74" rx="2" fill="#3b82f6" />
+    <rect x="14" y="12" width="48" height="18" rx="4" fill="#172554" stroke="#3b82f6" stroke-width="0.8" />
+    <text x="38" y="24" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8.5" font-weight="bold" fill="#60a5fa">CISCO</text>
+    <text x="238" y="24" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#64748b">Dic 2024</text>
+    <text x="14" y="44" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="#f8fafc">CCNA: Introducción a las</text>
+    <text x="14" y="59" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="#60a5fa">Redes (Networking Academy)</text>
+  </g>
+
+  <!-- Card 3: Linux Essentials -->
+  <g transform="translate(562, 60)">
+    <rect width="252" height="74" rx="10" fill="#0b1120" stroke="#ef4444" stroke-width="1" stroke-opacity="0.55" />
+    <rect x="0" y="0" width="4" height="74" rx="2" fill="#ef4444" />
+    <rect x="14" y="12" width="48" height="18" rx="4" fill="#3b0a1e" stroke="#ef4444" stroke-width="0.8" />
+    <text x="38" y="24" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8.5" font-weight="bold" fill="#fb7185">LINUX</text>
+    <text x="238" y="24" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#64748b">Abr 2025</text>
+    <text x="14" y="44" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="#f8fafc">Linux Essentials</text>
+    <text x="14" y="59" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="bold" fill="#fb7185">Cisco Networking Academy • UTVT</text>
+  </g>
+
+  <!-- Row 2: 2 Wide Cards -->
+  <!-- Card 4: Packet Tracer -->
+  <g transform="translate(26, 146)">
+    <rect width="386" height="68" rx="10" fill="#0b1120" stroke="#10b981" stroke-width="1" stroke-opacity="0.55" />
+    <rect x="0" y="0" width="4" height="68" rx="2" fill="#10b981" />
+    <rect x="14" y="12" width="48" height="18" rx="4" fill="#062e22" stroke="#10b981" stroke-width="0.8" />
+    <text x="38" y="24" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8.5" font-weight="bold" fill="#34d399">CISCO</text>
+    <text x="370" y="24" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#64748b">Sep 2024</text>
+    <text x="14" y="46" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="bold" fill="#f8fafc">Getting Started with Cisco Packet Tracer</text>
+    <text x="14" y="60" font-family="'JetBrains Mono', monospace" font-size="9" fill="#34d399">Simulación y Topologías de Red • Cisco Networking Academy</text>
+  </g>
+
+  <!-- Card 5: TOEFL -->
+  <g transform="translate(428, 146)">
+    <rect width="386" height="68" rx="10" fill="#0b1120" stroke="#a855f7" stroke-width="1" stroke-opacity="0.55" />
+    <rect x="0" y="0" width="4" height="68" rx="2" fill="#a855f7" />
+    <rect x="14" y="12" width="52" height="18" rx="4" fill="#1e1035" stroke="#a855f7" stroke-width="0.8" />
+    <text x="40" y="24" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8.5" font-weight="bold" fill="#c084fc">TOEFL</text>
+    <text x="370" y="24" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#64748b">2024</text>
+    <text x="14" y="46" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="bold" fill="#f8fafc">Acreditación del Idioma Inglés — Nivel A2</text>
+    <text x="14" y="60" font-family="'JetBrains Mono', monospace" font-size="9" fill="#c084fc">ETS • Educational Testing Service (En mejora continua)</text>
+  </g>
 </svg>
